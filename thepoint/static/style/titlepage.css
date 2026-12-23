@@ -99,6 +99,14 @@ main blockquote:before {
     text-align: center;
 }
 
+main p.safeministrycheck {
+    margin-top: 2rem;
+}
+
+main p.safeministrycheck img {
+    border: none;
+}
+
 aside.splash p {
     text-align: center;
 }

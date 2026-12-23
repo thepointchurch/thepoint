@@ -23,6 +23,7 @@ SECURE_CSP["frame-src"] = [  # NOQA: F405
     "https://www.youtube-nocookie.com/embed/",
     "https://calendar.google.com/calendar/",
 ]
+SECURE_CSP["img-src"].append("https://thepoint.safeministrycheck.com.au/verify/")
 
 LOCALE_PATHS = (BASE_DIR / "locale",)
 
