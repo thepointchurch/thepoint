@@ -112,6 +112,19 @@ div.logo p {
     background-repeat: no-repeat;
     background-position: center;
 }
+
+div:has(> table#hobbies) {
+    column-count: 2;
+}
+
+table#hobbies {
+    table-layout: fixed;
+    width: 100%;
+}
+
+table#hobbies td {
+    overflow-wrap: break-word;
+}
 {% endblock "stylesheet" %}
 {% block "titlepage" %}
 
