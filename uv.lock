@@ -419,7 +419,7 @@ wheels = [
 
 [[package]]
 name = "thepoint"
-version = "2026.11.2"
+version = "2026.12.30"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
